@@ -1,0 +1,6 @@
+Question,Business Question,Query / Calculation,Result
+1,Total cleaned delivered orders,Count cleaned delivered order rows,316981
+2,Net GMV by city since launch,SUM(delivered GMV + linked negative refunds) GROUP BY city,"{'Bengaluru': {'total_gmv': 32768928.7, 'refunded_gmv': -645156.96, 'net_gmv': 32123771.74}, 'Mumbai': {'total_gmv': 29750190.0, 'refunded_gmv': -586162.51, 'net_gmv': 29164027.49}, 'Gurugram': {'total_gmv': 17351666.92, 'refunded_gmv': -334294.26, 'net_gmv': 17017372.66}, 'Hyderabad': {'total_gmv': 17133019.82, 'refunded_gmv': -317167.3, 'net_gmv': 16815852.52}}"
+3,Night order share since launch,Night orders / total delivered orders since launch * 100,16.89
+4,Average order value of night and day,Mean GMV grouped by night and day,"{'Night AOV': np.float64(475.08), 'Day AOV': np.float64(575.3)}"
+5,On-time percentage of night and day,Count(delivered_minutes <= promised_minutes) / total orders * 100,"{'Night on-time %': np.float64(80.31), 'Day on-time %': np.float64(66.58)}"

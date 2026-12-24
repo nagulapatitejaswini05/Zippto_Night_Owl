@@ -1,0 +1,7 @@
+Issue,Rows affected before cleaning,Rows in cleaned transactions
+Duplicate order rows,3702,0
+UTC timestamp rows,102224,Converted to IST during cleaning
+City spelling variations,9,4
+Refunded status rows,10128,10005
+Negative GMV rows,10128,10005
+Test orders,917,0

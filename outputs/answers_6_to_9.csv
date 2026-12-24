@@ -1,0 +1,5 @@
+Question,Business Question,Query / Calculation,Result
+6,Contribution margin per order for night and day,((GMV - discount) * 22% + delivery fee - rider cost - packaging cost - night store cost) / orders,"{'Day': 97.17, 'Night': -22.78}"
+7,City with most negative night contribution margin,City-wise night contribution after all city night store costs divided by night orders,"{'City': 'Hyderabad', 'Margin': np.float64(-53.96)}"
+8,Night customer repeat rate,Customers with 2 or more night orders / customers with at least 1 night order * 100,85.72
+9,Night and day refund rate,Absolute linked refunded GMV / delivered GMV * 100,"{'Day': 1.81, 'Night': 2.72}"

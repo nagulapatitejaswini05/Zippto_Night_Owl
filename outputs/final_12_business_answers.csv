@@ -1,0 +1,13 @@
+Question,Business Question,Calculation,Result
+1,Total cleaned delivered orders,Count of cleaned delivered orders across all 16 weeks,"316,981 orders"
+2,Net GMV by city,Delivered GMV minus linked refunded GMV,"Bengaluru: Rs. 32,123,771.74; Mumbai: Rs. 29,164,027.49; Gurugram: Rs. 17,017,372.66; Hyderabad: Rs. 16,815,852.52"
+3,Night order share,Night delivered orders / total delivered orders since launch,16.89%
+4,Night and day average order value,GMV / delivered orders,Night: Rs. 475.08; Day: Rs. 575.30
+5,Night and day on-time percentage,Orders delivered within promised minutes / delivered orders,Night: 80.31%; Day: 66.58%
+6,Contribution margin per order,"Net revenue minus rider, packaging and night store costs, divided by orders",Night: Rs. -22.78; Day: Rs. 97.17
+7,City with most negative night contribution margin,Compare city-wise night contribution margin per order,Hyderabad: Rs. -53.96 per order
+8,Night customer repeat rate,Customers with 2+ night orders / customers with at least 1 night order,85.72%
+9,Night and day refund rate,Absolute linked refunded GMV / delivered GMV,Night: 2.72%; Day: 1.81%
+10,Duplicate order rows removed,Count of duplicate order IDs removed,"3,702 rows"
+11,Raw rows with UTC timestamps,Count of raw created_at values ending in Z,"102,224 rows"
+12,Free delivery experiment impact on night orders,Percentage lift in night orders per assigned user,Free delivery: 0.7467; Control: 0.6501; Lift: 14.85%; 95% CI: 0.06685 to 0.12636
